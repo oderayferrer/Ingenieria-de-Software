@@ -1,51 +1,32 @@
-# Ingeniería de Software 1
+# 📚 Ingeniería de Software 1 - UNLP
 
-Este repositorio contiene la resolución de las prácticas, ejercicios y trabajos correspondientes a la materia **Ingeniería de Software 1**. El curso se centra en las etapas del ciclo de vida del desarrollo de software: cómo se relevan y especifican los requerimientos, cómo se modela y diseña un sistema, y cómo se verifica su calidad.
-
----
+¡Hola! En este repositorio voy subiendo las resoluciones de las prácticas y ejercicios de la materia Ingeniería de Software 1, cursada en la Facultad de Informática de la UNLP.
 
 ## ⚠️ Disclaimer
 > [!IMPORTANT]
-> Las resoluciones compartidas en este repositorio son de carácter personal. No representan las soluciones oficiales de las cátedras.
+> Las resoluciones compartidas en este repositorio son de carácter personal. No representan necesariamente las soluciones oficiales de las cátedras. Úsalos como guía de estudio.
 
----
+## 🚀 Tecnologías Utilizadas
 
-## 📚 Estructura del Repositorio
+* **Formato de las resoluciones:** Markdown
+* **Técnicas:** Historias de Usuario, Casos de Uso y Diagramas de Transición de Estados (DTE)
+* **Control de Versiones:** Git & GitHub
 
-El contenido se organiza según los temas principales de la materia:
+## 📁 Prácticas Resueltas
 
-### 1. Procesos de Software y Metodologías
-Introducción a las distintas formas de organizar el desarrollo de un producto de software.
+🔹 [Práctica 2: Historias de Usuario](https://github.com/oderayferrer/Ingenieria-de-Software/blob/main/Practicas/Resueltas/Practica%202%20Historias%20de%20Usuario.md)
+🔹 [Práctica 3: Casos de Uso](https://github.com/oderayferrer/Ingenieria-de-Software/blob/main/Practicas/Resueltas/Practica%203%20-%20Casos%20de%20Uso.md)
+🔹 [Práctica 4: Diagramas de Transición de Estados (DTE)](https://github.com/oderayferrer/Ingenieria-de-Software/blob/main/Practicas/Resueltas/Practica%204%20-%20DTE.md)
 
-* **Conceptos clave:** Ciclo de vida del software, modelos de proceso (cascada, iterativos e incrementales), metodologías ágiles (Scrum, XP).
+También dejé las plantillas que uso: el [formato de Historias de Usuario](https://github.com/oderayferrer/Ingenieria-de-Software/blob/main/Practicas/Resueltas/Formato%20Historias%20de%20Usuario.md) y la [plantilla de Casos de Uso](https://github.com/oderayferrer/Ingenieria-de-Software/blob/main/Practicas/Resueltas/Plantilla%20Casos%20de%20Uso.md).
 
-### 2. Requerimientos
-Cómo identificar, documentar y validar lo que el sistema debe hacer.
+## 📖 Material de la Materia
 
-* **Conceptos clave:** Relevamiento, requerimientos funcionales y no funcionales, historias de usuario, casos de uso, especificación y validación.
+🔹 [Enunciados de las prácticas (PDF)](https://github.com/oderayferrer/Ingenieria-de-Software/tree/main/Practicas/PDF-Practicas)
+🔹 [Teorías](https://github.com/oderayferrer/Ingenieria-de-Software/tree/main/Teorias): introducción, elicitación y especificación (HU), ingeniería de requerimientos, casos de uso y DTE.
 
-### 3. Modelado y Diseño
-Representación de la estructura y el comportamiento del sistema antes de programarlo.
+## 📬 Contacto
 
-* **Lenguaje de modelado:** UML
-* **Conceptos clave:** Diagramas de casos de uso, de clases, de secuencia, de actividad y de estados; arquitectura y patrones de diseño.
+¿Tenés alguna duda, querés conectar o tenés alguna corrección?
 
-### 4. Verificación y Calidad
-* **Conceptos clave:** Testing (caja negra y caja blanca), casos de prueba, niveles de prueba, aseguramiento de la calidad y gestión de la configuración.
-
----
-
-## 🛠️ Tecnologías y Herramientas
-
-* **UML:** Herramientas de diagramación (por ejemplo, draw.io, StarUML o PlantUML).
-* **Git y GitHub:** Control de versiones y gestión del repositorio.
-
----
-
-## 🚀 Cómo navegar el repositorio
-
-Cada carpeta corresponde a una práctica o trabajo y puede incluir:
-
-* **Diagramas:** archivos de imagen, PDF o del programa de diagramación utilizado.
-* **Documentos:** especificaciones, informes y resoluciones de ejercicios.
-* **Código:** si algún trabajo incluye implementación, tendrá sus propias instrucciones dentro de la carpeta.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/oderay-ferrer)
